@@ -14,6 +14,8 @@ Build blocks and characters voxel by voxel, paint maps, add dialogs and music, a
 &nbsp;
 <a href="https://github.com/adrianderstroff/voxbit-releases/releases/latest/download/Voxbit-Player-Windows.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-player-dark.svg"><img src="assets/download-player-light.svg" alt="Download the player for Windows" height="56"></picture></a>
 &nbsp;
+<a href="https://github.com/adrianderstroff/voxbit-releases/releases/latest/download/Handbook.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/handbook-dark.svg"><img src="assets/handbook-light.svg" alt="The handbook (PDF)" height="56"></picture></a>
+&nbsp;
 <a href="https://adrianhasa.blog/misc/2026-09-voxbit/editor/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/web-editor-dark.svg"><img src="assets/web-editor-light.svg" alt="Open the web editor" height="56"></picture></a>
 </p>
 
@@ -30,6 +32,7 @@ The buttons above always get the newest build. Older builds are on the [releases
 |---|---|---|
 | **Voxbit-Editor-Windows.zip** | The editor | Unzip it and start `Voxbit Editor.exe` |
 | **Voxbit-Player-Windows.zip** | The player, with a small scene to walk around in | Unzip it and start `Voxbit Player.exe` |
+| **Handbook.pdf** | The Voxbit Editor Handbook: from your first game to materials, the shader graph and sharing your game | Open it in any PDF viewer |
 
 **Requirements:** Windows 10 or 11 (64-bit) with WebView2 (part of Windows 11) and a graphics card with WebGPU support.
 
