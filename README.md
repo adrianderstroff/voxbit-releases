@@ -26,13 +26,13 @@ Build blocks and characters voxel by voxel, paint maps, add dialogs and music, a
 
 ## Downloads
 
-The buttons above always get the newest build. Older builds are on the [releases page](https://github.com/adrianderstroff/voxbit-releases/releases).
+The buttons above always get the newest build (currently **0.3.0**). Older builds are on the [releases page](https://github.com/adrianderstroff/voxbit-releases/releases).
 
 | | What it is | How to start it |
 |---|---|---|
 | **Voxbit-Editor-Windows.zip** | The editor | Unzip it and start `Voxbit Editor.exe` |
 | **Voxbit-Player-Windows.zip** | The player, with a small scene to walk around in | Unzip it and start `Voxbit Player.exe` |
-| **Handbook.pdf** | The Voxbit Editor Handbook: from your first game to materials, the shader graph and sharing your game | Open it in any PDF viewer |
+| **Handbook.pdf** | The Voxbit Handbook: from your first game to materials, the shader graph and sharing your game | Open it in any PDF viewer |
 
 **Requirements:** Windows 10 or 11 (64-bit) with WebView2 (part of Windows 11) and a graphics card with WebGPU support.
 
