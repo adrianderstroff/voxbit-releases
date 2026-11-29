@@ -26,7 +26,7 @@ Build blocks and characters voxel by voxel, paint maps, add dialogs and music, a
 
 ## Downloads
 
-The buttons above always get the newest build (currently **0.4.0**). Older builds are on the [releases page](https://github.com/adrianderstroff/voxbit-releases/releases).
+The buttons above always get the newest build (currently **0.9.0**). Older builds are on the [releases page](https://github.com/adrianderstroff/voxbit-releases/releases).
 
 | | What it is | How to start it |
 |---|---|---|

@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.9.0",
   "url": "https://github.com/adrianderstroff/voxbit-releases/releases/latest",
-  "notes": "Much faster loading, large levels with a draw distance, a loading screen with a progress bar."
+  "notes": "Spoken dialogs in six languages, a UI editor with ready screens and Themes, the library split into toolkits, new map tools and a much faster big-map frame rate."
 }
